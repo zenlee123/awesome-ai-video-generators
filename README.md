@@ -38,6 +38,7 @@ Generate videos from text descriptions/prompts.
 | **Luma Dream Machine** | Realistic physics, smooth camera movement | Freemium | [lumalabs.ai](https://lumalabs.ai) |
 | **Vidu** | High-fidelity character consistency, Chinese & English | Freemium | [vidu.com](https://www.vidu.com) |
 | **Hailuo AI (MiniMax)** | Expressive motion, character animation | Free | [hailuoai.video](https://hailuoai.video) |
+| **RapVideoLab** | Creates short rap performances from topics or lyrics with generated vocals and beats. | Paid | [rapvideolab.com](https://rapvideolab.com/) |
 | **Sora** | OpenAI's video model, realistic world simulation | Waitlist/Paid | [openai.com](https://openai.com/sora) |
 | **Google Veo** | Google DeepMind's video generation, integrated with Vertex AI | Limited access | [deepmind.google](https://deepmind.google/technologies/veo/) |
 
@@ -52,6 +53,7 @@ Animate still images into video clips.
 | **HeyVid** | Upload images and transform into videos with AI-powered scene transitions and motion effects | [heyvid.ai](https://heyvid.ai) |
 | **Pika (Image Animate)** | Quick animation with style control | [pika.art](https://pika.art) |
 | **Kling Image-to-Video** | Long clip generation from single image | [klingai.com](https://klingai.com) |
+| **Genjutsu AI** | Animates photos of consenting participants using preset scenes for short dance clips and skits. | [genjutsuaimaker.com](https://genjutsuaimaker.com/) |
 | **DomoAI** | Stylized animation from reference images | [domoai.app](https://domoai.app) |
 
 ### Avatar & Talking Head
