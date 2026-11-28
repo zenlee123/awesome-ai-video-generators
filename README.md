@@ -137,6 +137,10 @@ Based on community testing across 100 standardized prompts:
 
 > Scores are subjective and based on community consensus. Your results may vary depending on prompt type and subject matter. See [methodology](docs/benchmark-methodology.md).
 
+### Editing Existing Footage
+
+- [Same-footage AI video editor comparison](https://valmera.io/alternatives/best-ai-video-editors#comparison-kit) — Source videos, edit requests, and measured MP4 revisions from Valmera, MakeMyClip, and Framely.
+
 ---
 
 ## Communities
