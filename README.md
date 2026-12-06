@@ -116,6 +116,7 @@ Key papers that shaped the field of AI video generation:
 - [AI Video Generation Prompt Engineering Tips](docs/prompt-engineering.md) - Write better prompts for consistent, high-quality results
 - [Building a Video Pipeline with Multiple AI Tools](docs/video-pipeline.md) - Combine generation, editing, and enhancement tools effectively
 - [Running Open Source Video Models Locally](docs/local-inference.md) - Hardware requirements and setup guides for self-hosted inference
+- [Price-check a short video before approving generation](docs/quote-budget-preview.md) - Compare duration and resolution against a synthetic budget using public rate data.
 
 ---
 
