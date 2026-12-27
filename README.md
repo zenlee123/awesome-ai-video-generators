@@ -52,6 +52,7 @@ Animate still images into video clips.
 | **HeyVid** | Upload images and transform into videos with AI-powered scene transitions and motion effects | [heyvid.ai](https://heyvid.ai) |
 | **Pika (Image Animate)** | Quick animation with style control | [pika.art](https://pika.art) |
 | **Kling Image-to-Video** | Long clip generation from single image | [klingai.com](https://klingai.com) |
+| **LobbyClip** | Two-photo duo scenes for friends, couples and pets; 480p/720p MP4 | [lobbyclip.com](https://www.lobbyclip.com/) |
 | **DomoAI** | Stylized animation from reference images | [domoai.app](https://domoai.app) |
 
 ### Avatar & Talking Head
